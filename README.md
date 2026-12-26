@@ -1,4 +1,10 @@
+<div align="center">
+
 # The Terror
+
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/the-terror)
+
+</div>
 
 A stark, light Omarchy theme drawn from pack ice, drift snow, crevasse slate, frozen iron, oxblood wool, and tallow brass. It features 15 original pen-and-ink and watercolor wallpapers inspired by the 1845 Franklin expedition and *The Terror*.
 
